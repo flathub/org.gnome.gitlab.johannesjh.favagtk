@@ -27,7 +27,7 @@
     "find /app/lib/python3*/site-packages -type d \\( -name tests -o -name test \\) -prune -exec rm -rf {} +"
   ],
   "modules": [
-    "requirements/python3-main.json",
+    "requirements/app.json",
     {
       "name": "favagtk",
       "builddir": true,
@@ -36,8 +36,8 @@
         {
           "type": "git",
           "url": "https://gitlab.gnome.org/johannesjh/favagtk.git",
-          "tag": "v2.1.0",
-          "commit": "80ed4cb31c69a413b766c689bbcc632134748d39"
+          "tag": "v2.1.1",
+          "commit": "b5841b95d2b59ed17640f80678df13bce67441da"
         }
       ],
       "config-opts": ["-Dprofile=release"]
