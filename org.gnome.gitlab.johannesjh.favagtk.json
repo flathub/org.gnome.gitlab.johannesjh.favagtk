@@ -36,8 +36,8 @@
         {
           "type": "git",
           "url": "https://gitlab.gnome.org/johannesjh/favagtk.git",
-          "tag": "v2.1.1",
-          "commit": "b5841b95d2b59ed17640f80678df13bce67441da"
+          "tag": "v2.1.2",
+          "commit": "b6e4e066d83fa4ee9a1ea9e144f139bacf3a052f"
         }
       ],
       "config-opts": ["-Dprofile=release"]
